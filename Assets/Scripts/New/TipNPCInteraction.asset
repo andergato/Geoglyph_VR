@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6156c7f20a7151459bb0a68846b0763, type: 3}
+  m_Name: TipNPCInteraction
+  m_EditorClassIdentifier: 
+  tipId: 
+  title: 
+  body: Click on NPCs to interact
+  showConditions:
+  - {fileID: 11400000, guid: 0ea077d9a7966d745871ce7fb09521cf, type: 2}
+  showDelay: 0
+  priority: 0
+  hideConditions:
+  - {fileID: 11400000, guid: 57c8be67579ab5e43b9cfd269739d055, type: 2}
+  autoHideAfter: 0
+  showOnce: 1
+  persistCompletion: 0
+  panelPrefab: {fileID: 0}
+  image: {fileID: 0}
+  icon: {fileID: 0}
+  accentColor: {r: 1, g: 1, b: 1, a: 1}
